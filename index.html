@@ -8,7 +8,13 @@
 <body style="margin: 0; overflow: hidden; background: #e9ecef;">
     <script>
         async function run() {
-            await cheerpjInit({version: 11});
+            await cheerpjInit({
+                version: 11,
+                javaProperties: [
+                    "swing.defaultlaf=javax.swing.plaf.metal.MetalLookAndFeel",
+                    "flatlaf.useNativeLibrary=false"
+                ]
+            });
             cheerpjCreateDisplay(1280, 720);
             await cheerpjRunJar("/app/pharmacy-app/app.jar");
         }
