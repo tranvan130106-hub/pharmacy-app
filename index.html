@@ -8,7 +8,7 @@
 <body style="margin: 0; overflow: hidden; background: #e9ecef;">
     <script>
         async function run() {
-            await cheerpjInit();
+            await cheerpjInit({version: 11});
             cheerpjCreateDisplay(1280, 720);
             await cheerpjRunJar("/app/pharmacy-app/app.jar");
         }
